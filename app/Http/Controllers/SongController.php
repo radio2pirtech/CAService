@@ -121,26 +121,6 @@ class SongController extends Controller
         ]);
     }
 
-    private function formatSong(Song $song): ?array
-    {
-        $media = $song->getFirstMedia('audio');
-        if (!$media || !$media->getPath()) {
-            return null;
-        }
-
-        return [
-            'id'          => $song->id,
-            'title'       => $song->title,
-            'artist'      => $song->artist,
-            'album'       => $song->album,
-            'length'      => $song->length,
-            'bpm'         => $song->bpm,
-            'year'        => $song->year,
-            'file_url'    => $media->getFullUrl(),
-            'cover_image' => url("/api/songs/{$song->id}/cover_image"),
-        ];
-    }
-
     private function validationError(string $message)
     {
         throw ValidationException::withMessages(['file' => [$message]]);

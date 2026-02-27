@@ -1,0 +1,24 @@
+﻿Starting comprehensive email services test with REAL DATA...
+Testing for User: admin@gmail.com
+Testing with Service: Proprietorship
+Testing with UserService ID: 1
+
+Sending WelcomeMail... [PASS]
+Sending ServiceAppliedMail... [FAIL] -> Expected response code "354" but got code "550", with message "550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing".
+Trace: #0 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(198): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->assertResponseCode('550 5.7.0 Too m...', Array)
+#1 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\EsmtpTransport.php(150): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->executeCommand('DATA\r\n', Array)
+#2 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(220): Symfony\Component\Mailer\Transport\Smtp\EsmtpT...
+Sending ServicePurchasedMail... [FAIL] -> Expected response code "354" but got code "550", with message "550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing".
+Trace: #0 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(198): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->assertResponseCode('550 5.7.0 Too m...', Array)
+#1 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\EsmtpTransport.php(150): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->executeCommand('DATA\r\n', Array)
+#2 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(220): Symfony\Component\Mailer\Transport\Smtp\EsmtpT...
+Sending ServiceFinalizedMail... [FAIL] -> Expected response code "354" but got code "550", with message "550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing".
+Trace: #0 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(198): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->assertResponseCode('550 5.7.0 Too m...', Array)
+#1 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\EsmtpTransport.php(150): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->executeCommand('DATA\r\n', Array)
+#2 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(220): Symfony\Component\Mailer\Transport\Smtp\EsmtpT...
+Sending CustomNotificationMail... [FAIL] -> Expected response code "354" but got code "550", with message "550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing".
+Trace: #0 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(198): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->assertResponseCode('550 5.7.0 Too m...', Array)
+#1 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\EsmtpTransport.php(150): Symfony\Component\Mailer\Transport\Smtp\SmtpTransport->executeCommand('DATA\r\n', Array)
+#2 D:\wamp64\www\Accounts\vendor\symfony\mailer\Transport\Smtp\SmtpTransport.php(220): Symfony\Component\Mailer\Transport\Smtp\EsmtpT...
+
+Test suite complete.

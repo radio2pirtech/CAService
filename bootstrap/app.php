@@ -13,8 +13,17 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        //
+        $middleware->alias([
+            'super_admin' => \App\Http\Middleware\IsSuperAdmin::class,
+            'accountant'  => \App\Http\Middleware\AccountantMiddleware::class,
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
-        //
+        $exceptions->shouldRenderJsonWhen(function ($request, $e) {
+            if ($request->is('api/*')) {
+                return true;
+            }
+ 
+            return $request->expectsJson();
+        });
     })->create();
